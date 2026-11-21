@@ -67,7 +67,7 @@ namespace POGMods.CustomItems
             {
                 ModId = ItemIds.Mod,
                 ContentId = ItemIds.EmberLantern,
-                ShellKind = ShellFactory.ItemShellKind.Diamond,
+                ShellKind = ItemShellKind.Diamond,
 
                 Visual = ItemVisual.Obj(model),
 
