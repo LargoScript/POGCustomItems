@@ -13,7 +13,7 @@
 
   <ItemGroup>
     <!-- The content framework. Everything this mod does goes through its public API. -->
-    <ProjectReference Include="..\POGContentLib\POGContentLib.csproj" />
+    <ProjectReference Include="..\POGLib\POGLib.csproj" />
   </ItemGroup>
 
   <ItemGroup>

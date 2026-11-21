@@ -3,20 +3,20 @@ using System.IO;
 using Il2Cpp;
 using MelonLoader;
 using MelonLoader.Utils;
-using POGContentLib.Core;
-using POGContentLib.Items;
+using POGLib.Core;
+using POGLib.Items;
 using UnityEngine;
 
 [assembly: MelonInfo(typeof(POGMods.CustomItems.CustomItemsMelon), "POG Custom Items", "2.0.0", "largo", "")]
 
 namespace POGMods.CustomItems
 {
-    // Demonstration pack for POGContentLib. Its job is to be READ: every item here exists to show one
+    // Demonstration pack for POGLib. Its job is to be READ: every item here exists to show one
     // way of building content, with the reasoning in comments rather than in a separate tutorial that
     // drifts out of date. If you are writing your own pack, copy this project and replace the items.
     //
     // Before this rewrite POGCustomItems was itself a miniature framework — its own prefab registrar,
-    // localization and visual code, all of which POGContentLib now owns. That version is archived at
+    // localization and visual code, all of which POGLib now owns. That version is archived at
     // archive/legacy_source/POGCustomItems_pre_contentlib/ (and in this folder's own git history).
 
     internal static class ItemIds
@@ -110,11 +110,11 @@ namespace POGMods.CustomItems
             try
             {
                 ItemRegistration.RegisterAll();
-                MelonLogger.Msg("POG Custom Items 2.0.0 loaded (demonstration pack on POGContentLib).");
+                MelonLogger.Msg("POG Custom Items 2.0.0 loaded (demonstration pack on POGLib).");
             }
             catch (Exception ex)
             {
-                // A content pack must never take the framework down with it: POGContentLib serves every
+                // A content pack must never take the framework down with it: POGLib serves every
                 // other pack in the load order.
                 MelonLogger.Error($"[CustomItems] Registration failed: {ex}");
             }

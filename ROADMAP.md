@@ -1,11 +1,11 @@
 # POGCustomItems — Roadmap
 
-The pack's goal is coverage: every tier POGContentLib offers should have one item here that exercises
+The pack's goal is coverage: every tier POGLib offers should have one item here that exercises
 it and can be looked at in game. A tier with no item in this pack is a tier nobody has actually run.
 
 ## Done (2.0.0)
 
-- [x] Rewritten as a demonstration pack on POGContentLib; the old in-house framework is archived
+- [x] Rewritten as a demonstration pack on POGLib; the old in-house framework is archived
       (`archive/legacy_source/POGCustomItems_pre_contentlib/`).
 - [x] **Ember Lantern** — custom OBJ mesh loaded at runtime, three materials, glow restricted to the
       shade via `GlowCapability.MaterialFilter`.
@@ -23,7 +23,7 @@ it and can be looked at in game. A tier with no item in this pack is a tier nobo
       appearance (POGCustomStones covers this today; the demonstration pack should stand alone).
 - [ ] An item demonstrating **natural loot placement** (`LootPlacement`) rather than spawner-only
       appearance.
-- [ ] An **AssetBundle-tier** item once Milestone 0.2 in POGContentLib's roadmap passes — the same
+- [ ] An **AssetBundle-tier** item once Milestone 0.2 in POGLib's roadmap passes — the same
       lantern is the natural candidate, so the two tiers can be compared side by side.
 
 ## Ideas
@@ -39,5 +39,5 @@ Inherited from the framework, not from this pack:
 
 - Templates are built with a retry after scene load and need their shell prefab in memory.
 - Spawning and consuming are host-side.
-- `ForceSamePrefabs = true` means every player needs the same packs installed; POGContentLib's parity
+- `ForceSamePrefabs = true` means every player needs the same packs installed; POGLib's parity
   layer reports mismatches.
